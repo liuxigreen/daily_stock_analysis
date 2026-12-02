@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "market_context": {
     "main_line": "AI分析失败，无数据",
-    "accumulating": "汽车制造、食品行业、房地产",
+    "accumulating": "生物制药、电力行业、煤炭行业",
     "overheated": "",
     "sentiment": "neutral",
     "policy": ""
