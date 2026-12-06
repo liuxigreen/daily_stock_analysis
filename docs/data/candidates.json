@@ -1,164 +1,164 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "candidates": [
     {
-      "code": "000716",
-      "name": "黑芝麻",
-      "source": "accumulation",
-      "reason": "蓄势信号：活跃蓄势：成交/市值33.0%，涨+1.6%",
-      "market_cap_yi": 51.0,
-      "score": 100.0,
-      "pe": -104.8,
-      "pb": 1.98
-    },
-    {
-      "code": "002165",
-      "name": "红 宝 丽",
-      "source": "accumulation",
-      "reason": "蓄势信号：活跃蓄势：成交/市值26.5%，涨+1.9%",
-      "market_cap_yi": 55.0,
-      "score": 100.0,
-      "pe": 316.1,
-      "pb": 3.81
-    },
-    {
-      "code": "300369",
-      "name": "绿盟科技",
-      "source": "accumulation",
-      "reason": "蓄势信号：活跃蓄势：成交/市值22.7%，涨+1.7%",
-      "market_cap_yi": 119.0,
-      "score": 100.0,
-      "pe": -256.92,
-      "pb": 4.67
-    },
-    {
-      "code": "603496",
-      "name": "恒为科技",
-      "source": "accumulation",
-      "reason": "蓄势信号：活跃蓄势：成交/市值15.4%，涨+1.3%",
-      "market_cap_yi": 73.0,
-      "score": 100.0,
-      "pe": 208.52,
-      "pb": 5.13
-    },
-    {
-      "code": "002261",
-      "name": "拓维信息",
-      "source": "accumulation",
-      "reason": "蓄势信号：活跃蓄势：成交/市值27.3%，涨+0.6%",
-      "market_cap_yi": 390.0,
-      "score": 97.0,
-      "pe": 609.07,
-      "pb": 14.92
-    },
-    {
-      "code": "301316",
-      "name": "慧博云通",
-      "source": "accumulation",
-      "reason": "蓄势信号：活跃蓄势：成交/市值13.6%，涨+1.3%",
-      "market_cap_yi": 214.0,
-      "score": 97.0,
-      "pe": 217.89,
-      "pb": 19.15
-    },
-    {
-      "code": "300398",
-      "name": "飞凯材料",
+      "code": "601016",
+      "name": "节能风电",
       "source": "chain",
-      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "reason": "产业链传导(光伏风电): 待补涨，产能出清 → 价格企稳 → 十五五新能源规划 → 装机旺季",
       "market_cap_yi": 181.0,
       "score": 90.0,
-      "pe": 44.82,
-      "pb": 3.4
+      "pe": 26.04,
+      "pb": 1.01
     },
     {
-      "code": "600877",
-      "name": "电科芯片",
+      "code": "301155",
+      "name": "海力风电",
       "source": "chain",
-      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 120.0,
+      "reason": "产业链传导(光伏风电): 待补涨，产能出清 → 价格企稳 → 十五五新能源规划 → 装机旺季",
+      "market_cap_yi": 78.0,
       "score": 90.0,
-      "pe": 252.75,
-      "pb": 4.82
+      "pe": 22.53,
+      "pb": 1.4
     },
     {
-      "code": "001369",
-      "name": "双欣材料",
+      "code": "300093",
+      "name": "金刚光伏",
       "source": "chain",
-      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 112.0,
+      "reason": "产业链传导(光伏风电): 待补涨，产能出清 → 价格企稳 → 十五五新能源规划 → 装机旺季",
+      "market_cap_yi": 57.0,
       "score": 90.0,
-      "pe": 15.77,
-      "pb": 1.58
+      "pe": 12.37,
+      "pb": 3.1
     },
     {
-      "code": "002756",
-      "name": "永兴材料",
-      "source": "chain",
-      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 177.0,
-      "score": 90.0,
-      "pe": 26.32,
-      "pb": 1.28
+      "code": "600261",
+      "name": "阳光照明",
+      "source": "screening",
+      "reason": "中盘蓄势：52亿，涨+1.8%，活跃度18.5%",
+      "market_cap_yi": 52.0,
+      "score": 75.0,
+      "pe": 27.93,
+      "pb": 1.55
     },
     {
-      "code": "000901",
-      "name": "航天科技",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 99.0,
-      "score": 90.0,
-      "pe": 140.57,
-      "pb": 2.35
+      "code": "000993",
+      "name": "闽东电力",
+      "source": "screening",
+      "reason": "中盘蓄势：54亿，涨-1.4%，活跃度18.0%",
+      "market_cap_yi": 54.0,
+      "score": 75.0,
+      "pe": 90.77,
+      "pb": 2.07
     },
     {
-      "code": "688522",
-      "name": "纳睿雷达",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
+      "code": "002164",
+      "name": "宁波东力",
+      "source": "screening",
+      "reason": "中盘蓄势：125亿，涨+1.3%，活跃度17.9%",
+      "market_cap_yi": 125.0,
+      "score": 75.0,
+      "pe": 63.54,
+      "pb": 7.98
+    },
+    {
+      "code": "002246",
+      "name": "北化股份",
+      "source": "screening",
+      "reason": "中盘蓄势：135亿，涨-0.6%，活跃度25.6%",
+      "market_cap_yi": 135.0,
+      "score": 75.0,
+      "pe": 51.23,
+      "pb": 4.03
+    },
+    {
+      "code": "002685",
+      "name": "华东重机",
+      "source": "screening",
+      "reason": "中盘蓄势：77亿，涨+2.1%，活跃度26.5%",
+      "market_cap_yi": 77.0,
+      "score": 75.0,
+      "pe": 115.86,
+      "pb": 4.66
+    },
+    {
+      "code": "002708",
+      "name": "光洋股份",
+      "source": "screening",
+      "reason": "中盘蓄势：152亿，涨+2.5%，活跃度20.2%",
+      "market_cap_yi": 152.0,
+      "score": 75.0,
+      "pe": 148.19,
+      "pb": 8.6
+    },
+    {
+      "code": "300047",
+      "name": "天源迪科",
+      "source": "screening",
+      "reason": "中盘蓄势：74亿，涨+2.3%，活跃度24.0%",
+      "market_cap_yi": 74.0,
+      "score": 75.0,
+      "pe": 241.16,
+      "pb": 2.23
+    },
+    {
+      "code": "300077",
+      "name": "国民技术",
+      "source": "screening",
+      "reason": "中盘蓄势：119亿，涨+1.7%，活跃度18.5%",
+      "market_cap_yi": 119.0,
+      "score": 75.0,
+      "pe": -87.8,
+      "pb": 6.76
+    },
+    {
+      "code": "300287",
+      "name": "飞利信",
+      "source": "screening",
+      "reason": "中盘蓄势：65亿，涨+0.2%，活跃度15.3%",
+      "market_cap_yi": 65.0,
+      "score": 75.0,
+      "pe": -40.91,
+      "pb": 6.43
+    },
+    {
+      "code": "603366",
+      "name": "日出东方",
+      "source": "screening",
+      "reason": "中盘蓄势：76亿，涨+2.1%，活跃度14.8%",
+      "market_cap_yi": 76.0,
+      "score": 74.76315789473685,
+      "pe": 43.3,
+      "pb": 1.73
+    },
+    {
+      "code": "000815",
+      "name": "美利云",
+      "source": "screening",
+      "reason": "中盘蓄势：105亿，涨+0.3%，活跃度13.2%",
+      "market_cap_yi": 105.0,
+      "score": 73.23809523809524,
+      "pe": 158.14,
+      "pb": 7.33
+    },
+    {
+      "code": "301391",
+      "name": "卡莱特",
+      "source": "screening",
+      "reason": "中盘蓄势：71亿，涨+2.9%，活跃度13.2%",
       "market_cap_yi": 71.0,
-      "score": 90.0,
-      "pe": 46.56,
-      "pb": 2.98
-    },
-    {
-      "code": "688552",
-      "name": "航天南湖",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 102.0,
-      "score": 90.0,
-      "pe": 336.0,
-      "pb": 3.96
-    },
-    {
-      "code": "688543",
-      "name": "国科军工",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 104.0,
-      "score": 90.0,
-      "pe": 35.17,
-      "pb": 4.42
-    },
-    {
-      "code": "603698",
-      "name": "航天工程",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 91.0,
-      "score": 90.0,
-      "pe": 42.4,
-      "pb": 2.59
+      "score": 73.15492957746478,
+      "pe": 354.14,
+      "pb": 3.28
     }
   ],
   "stats": {
     "total": 15,
     "by_source": {
-      "accumulation": 6,
-      "chain": 9
+      "chain": 3,
+      "screening": 12
     },
-    "avg_market_cap": 131,
+    "avg_market_cap": 95,
     "data_source_status": "ok"
   }
 }
