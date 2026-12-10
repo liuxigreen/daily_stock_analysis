@@ -1,10 +1,164 @@
 {
-  "date": "2026-12-09",
-  "candidates": [],
+  "date": "2026-12-10",
+  "candidates": [
+    {
+      "code": "603232",
+      "name": "格尔软件",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值21.5%，涨+1.2%",
+      "market_cap_yi": 55.0,
+      "score": 100.0,
+      "pe": -65.19,
+      "pb": 4.37
+    },
+    {
+      "code": "300324",
+      "name": "旋极信息",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值17.7%，涨+1.7%",
+      "market_cap_yi": 113.0,
+      "score": 100.0,
+      "pe": -23.9,
+      "pb": 4.86
+    },
+    {
+      "code": "000525",
+      "name": "红太阳",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值14.1%，涨+1.8%",
+      "market_cap_yi": 74.0,
+      "score": 100.0,
+      "pe": -19.69,
+      "pb": 2.88
+    },
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值13.6%，涨+0.7%",
+      "market_cap_yi": 120.0,
+      "score": 100.0,
+      "pe": 48.73,
+      "pb": 2.06
+    },
+    {
+      "code": "688535",
+      "name": "华海诚科",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值13.5%，涨+1.2%",
+      "market_cap_yi": 158.0,
+      "score": 100.0,
+      "pe": 363.9,
+      "pb": 6.95
+    },
+    {
+      "code": "000592",
+      "name": "平潭发展",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值13.1%，涨+1.7%",
+      "market_cap_yi": 129.0,
+      "score": 100.0,
+      "pe": -112.06,
+      "pb": 7.62
+    },
+    {
+      "code": "002657",
+      "name": "中科金财",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值12.3%，涨+1.4%",
+      "market_cap_yi": 53.0,
+      "score": 100.0,
+      "pe": -48.28,
+      "pb": 3.45
+    },
+    {
+      "code": "002889",
+      "name": "东方嘉盛",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值11.8%，涨+0.8%",
+      "market_cap_yi": 60.0,
+      "score": 100.0,
+      "pe": 58.96,
+      "pb": 2.32
+    },
+    {
+      "code": "688456",
+      "name": "有研粉材",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值11.5%，涨+1.1%",
+      "market_cap_yi": 63.0,
+      "score": 100.0,
+      "pe": 90.15,
+      "pb": 4.82
+    },
+    {
+      "code": "600127",
+      "name": "金健米业",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值11.4%，涨+1.6%",
+      "market_cap_yi": 56.0,
+      "score": 100.0,
+      "pe": 1474.58,
+      "pb": 8.53
+    },
+    {
+      "code": "603118",
+      "name": "共进股份",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值10.4%，涨+0.5%",
+      "market_cap_yi": 118.0,
+      "score": 100.0,
+      "pe": 150.3,
+      "pb": 2.37
+    },
+    {
+      "code": "300139",
+      "name": "晓程科技",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值10.0%，涨+1.7%",
+      "market_cap_yi": 105.0,
+      "score": 100.0,
+      "pe": 70.0,
+      "pb": 9.21
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值25.3%，涨+0.4%",
+      "market_cap_yi": 314.0,
+      "score": 97.0,
+      "pe": 1130.83,
+      "pb": 7.76
+    },
+    {
+      "code": "300398",
+      "name": "飞凯材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 171.0,
+      "score": 90.0,
+      "pe": 42.25,
+      "pb": 3.2
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 128.0,
+      "score": 90.0,
+      "pe": 271.0,
+      "pb": 5.17
+    }
+  ],
   "stats": {
-    "total": 0,
-    "by_source": {},
-    "avg_market_cap": 0,
-    "data_source_status": "no_candidates"
+    "total": 15,
+    "by_source": {
+      "accumulation": 13,
+      "chain": 2
+    },
+    "avg_market_cap": 114,
+    "data_source_status": "ok"
   }
 }
