@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "summary": {
     "total": 23,
     "watching": 23,
     "buying": 0,
     "holding": 0,
     "exited": 0,
-    "total_pnl": "-10.12%",
-    "avg_pnl_pct": -10.12
+    "total_pnl": "-9.65%",
+    "avg_pnl_pct": -9.65
   },
   "stocks": [
     {
@@ -19,9 +19,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-16",
       "added_price": 26.3,
-      "current_price": 24.52,
-      "change_pct_today": -0.89,
-      "pnl_pct": -6.77,
+      "current_price": 24.84,
+      "change_pct_today": 1.31,
+      "pnl_pct": -5.55,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -44,9 +44,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-20",
       "added_price": 31.41,
-      "current_price": 27.87,
-      "change_pct_today": -3.83,
-      "pnl_pct": -11.27,
+      "current_price": 27.59,
+      "change_pct_today": -1.0,
+      "pnl_pct": -12.16,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -69,9 +69,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-20",
       "added_price": 30.26,
-      "current_price": 30.59,
-      "change_pct_today": 0.46,
-      "pnl_pct": 1.09,
+      "current_price": 30.79,
+      "change_pct_today": 0.65,
+      "pnl_pct": 1.75,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -94,9 +94,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-20",
       "added_price": 14.91,
-      "current_price": 13.53,
-      "change_pct_today": -0.51,
-      "pnl_pct": -9.26,
+      "current_price": 13.38,
+      "change_pct_today": -1.11,
+      "pnl_pct": -10.26,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -119,9 +119,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-20",
       "added_price": 35.27,
-      "current_price": 26.69,
-      "change_pct_today": 0.38,
-      "pnl_pct": -24.33,
+      "current_price": 26.21,
+      "change_pct_today": -1.8,
+      "pnl_pct": -25.69,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -144,9 +144,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-21",
       "added_price": 10.61,
-      "current_price": 10.51,
-      "change_pct_today": -1.59,
-      "pnl_pct": -0.94,
+      "current_price": 10.23,
+      "change_pct_today": -2.66,
+      "pnl_pct": -3.58,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -169,9 +169,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-22",
       "added_price": 36.2,
-      "current_price": 28.81,
-      "change_pct_today": -1.81,
-      "pnl_pct": -20.41,
+      "current_price": 28.38,
+      "change_pct_today": -1.49,
+      "pnl_pct": -21.6,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -194,9 +194,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-22",
       "added_price": 36.48,
-      "current_price": 26.11,
-      "change_pct_today": -0.8,
-      "pnl_pct": -28.43,
+      "current_price": 26.06,
+      "change_pct_today": -0.19,
+      "pnl_pct": -28.56,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -219,9 +219,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-23",
       "added_price": 11.28,
-      "current_price": 9.48,
-      "change_pct_today": 0.85,
-      "pnl_pct": -15.96,
+      "current_price": 9.68,
+      "change_pct_today": 2.11,
+      "pnl_pct": -14.18,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -244,9 +244,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-23",
       "added_price": 15.28,
-      "current_price": 16.68,
-      "change_pct_today": 1.21,
-      "pnl_pct": 9.16,
+      "current_price": 16.69,
+      "change_pct_today": 0.06,
+      "pnl_pct": 9.23,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -270,7 +270,7 @@
       "added_date": "2026-10-26",
       "added_price": 11.9,
       "current_price": 10.81,
-      "change_pct_today": 0.84,
+      "change_pct_today": 0,
       "pnl_pct": -9.16,
       "data_source": "tencent",
       "catalyst_alerts": [
@@ -294,9 +294,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-27",
       "added_price": 12.03,
-      "current_price": 10.34,
-      "change_pct_today": 1.47,
-      "pnl_pct": -14.05,
+      "current_price": 10.44,
+      "change_pct_today": 0.97,
+      "pnl_pct": -13.22,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -319,9 +319,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-28",
       "added_price": 13.27,
-      "current_price": 12.23,
-      "change_pct_today": -0.33,
-      "pnl_pct": -7.84,
+      "current_price": 12.48,
+      "change_pct_today": 2.04,
+      "pnl_pct": -5.95,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -344,9 +344,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-10-28",
       "added_price": 12.6,
-      "current_price": 12.79,
-      "change_pct_today": -4.27,
-      "pnl_pct": 1.51,
+      "current_price": 12.8,
+      "change_pct_today": 0.08,
+      "pnl_pct": 1.59,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -369,9 +369,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-02",
       "added_price": 5.1,
-      "current_price": 4.97,
-      "change_pct_today": 0.2,
-      "pnl_pct": -2.55,
+      "current_price": 5.02,
+      "change_pct_today": 1.01,
+      "pnl_pct": -1.57,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -394,9 +394,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-05",
       "added_price": 3.06,
-      "current_price": 2.84,
-      "change_pct_today": 1.43,
-      "pnl_pct": -7.19,
+      "current_price": 2.89,
+      "change_pct_today": 1.76,
+      "pnl_pct": -5.56,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -419,9 +419,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-06",
       "added_price": 47.96,
-      "current_price": 38.18,
-      "change_pct_today": -1.27,
-      "pnl_pct": -20.39,
+      "current_price": 38.25,
+      "change_pct_today": 0.18,
+      "pnl_pct": -20.25,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -444,9 +444,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-06",
       "added_price": 17.56,
-      "current_price": 13.17,
-      "change_pct_today": 1.31,
-      "pnl_pct": -25.0,
+      "current_price": 13.5,
+      "change_pct_today": 2.51,
+      "pnl_pct": -23.12,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -469,9 +469,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-09",
       "added_price": 43.42,
-      "current_price": 36.35,
-      "change_pct_today": 0.03,
-      "pnl_pct": -16.28,
+      "current_price": 37.42,
+      "change_pct_today": 2.94,
+      "pnl_pct": -13.82,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -494,9 +494,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-10",
       "added_price": 48.9,
-      "current_price": 43.12,
-      "change_pct_today": -0.83,
-      "pnl_pct": -11.82,
+      "current_price": 42.83,
+      "change_pct_today": -0.67,
+      "pnl_pct": -12.41,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -519,9 +519,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-11",
       "added_price": 2.92,
-      "current_price": 2.97,
-      "change_pct_today": -1.33,
-      "pnl_pct": 1.71,
+      "current_price": 3.08,
+      "change_pct_today": 3.7,
+      "pnl_pct": 5.48,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -544,9 +544,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-12",
       "added_price": 68.18,
-      "current_price": 60.4,
-      "change_pct_today": -1.82,
-      "pnl_pct": -11.41,
+      "current_price": 60.63,
+      "change_pct_today": 0.38,
+      "pnl_pct": -11.07,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
@@ -569,9 +569,9 @@
       "timeframe": "12-18个月",
       "added_date": "2026-11-12",
       "added_price": 15.48,
-      "current_price": 14.97,
-      "change_pct_today": 0.94,
-      "pnl_pct": -3.29,
+      "current_price": 15.13,
+      "change_pct_today": 1.07,
+      "pnl_pct": -2.26,
       "data_source": "tencent",
       "catalyst_alerts": [
         {
