@@ -1,10 +1,164 @@
 {
-  "date": "2026-12-14",
-  "candidates": [],
+  "date": "2026-12-15",
+  "candidates": [
+    {
+      "code": "300398",
+      "name": "飞凯材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 164.0,
+      "score": 90.0,
+      "pe": 40.41,
+      "pb": 3.06
+    },
+    {
+      "code": "000672",
+      "name": "上峰材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 122.0,
+      "score": 90.0,
+      "pe": 18.64,
+      "pb": 1.04
+    },
+    {
+      "code": "301090",
+      "name": "华润材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 86.0,
+      "score": 90.0,
+      "pe": -100.0,
+      "pb": 1.29
+    },
+    {
+      "code": "002756",
+      "name": "永兴材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 175.0,
+      "score": 90.0,
+      "pe": 25.99,
+      "pb": 1.26
+    },
+    {
+      "code": "000697",
+      "name": "炼石航空",
+      "source": "chain",
+      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
+      "market_cap_yi": 122.0,
+      "score": 90.0,
+      "pe": -17.16,
+      "pb": 3.72
+    },
+    {
+      "code": "688522",
+      "name": "纳睿雷达",
+      "source": "chain",
+      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
+      "market_cap_yi": 66.0,
+      "score": 90.0,
+      "pe": 43.33,
+      "pb": 2.78
+    },
+    {
+      "code": "603698",
+      "name": "航天工程",
+      "source": "chain",
+      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
+      "market_cap_yi": 86.0,
+      "score": 90.0,
+      "pe": 40.25,
+      "pb": 2.46
+    },
+    {
+      "code": "688552",
+      "name": "航天南湖",
+      "source": "chain",
+      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
+      "market_cap_yi": 88.0,
+      "score": 90.0,
+      "pe": 290.33,
+      "pb": 3.42
+    },
+    {
+      "code": "002709",
+      "name": "天赐材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 497.0,
+      "score": 87.0,
+      "pe": 34.32,
+      "pb": 2.36
+    },
+    {
+      "code": "601021",
+      "name": "春秋航空",
+      "source": "chain",
+      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
+      "market_cap_yi": 458.0,
+      "score": 87.0,
+      "pe": 19.67,
+      "pb": 2.53
+    },
+    {
+      "code": "600396",
+      "name": "华电辽能",
+      "source": "screening",
+      "reason": "中盘蓄势：148亿，涨-0.7%，活跃度20.9%",
+      "market_cap_yi": 148.0,
+      "score": 75.0,
+      "pe": 521.24,
+      "pb": 11.33
+    },
+    {
+      "code": "600797",
+      "name": "浙大网新",
+      "source": "screening",
+      "reason": "中盘蓄势：94亿，涨+2.2%，活跃度45.2%",
+      "market_cap_yi": 94.0,
+      "score": 75.0,
+      "pe": -182.8,
+      "pb": 2.91
+    },
+    {
+      "code": "603890",
+      "name": "春秋电子",
+      "source": "screening",
+      "reason": "中盘蓄势：67亿，涨-0.5%，活跃度16.5%",
+      "market_cap_yi": 67.0,
+      "score": 75.0,
+      "pe": 20.88,
+      "pb": 1.76
+    },
+    {
+      "code": "000678",
+      "name": "襄阳轴承",
+      "source": "screening",
+      "reason": "中盘蓄势：80亿，涨+0.6%，活跃度17.3%",
+      "market_cap_yi": 80.0,
+      "score": 75.0,
+      "pe": -157.82,
+      "pb": 10.26
+    },
+    {
+      "code": "000721",
+      "name": "西安饮食",
+      "source": "screening",
+      "reason": "中盘蓄势：57亿，涨-0.8%，活跃度35.7%",
+      "market_cap_yi": 57.0,
+      "score": 75.0,
+      "pe": -39.11,
+      "pb": 57.04
+    }
+  ],
   "stats": {
-    "total": 0,
-    "by_source": {},
-    "avg_market_cap": 0,
-    "data_source_status": "no_candidates"
+    "total": 15,
+    "by_source": {
+      "chain": 10,
+      "screening": 5
+    },
+    "avg_market_cap": 154,
+    "data_source_status": "ok"
   }
 }
