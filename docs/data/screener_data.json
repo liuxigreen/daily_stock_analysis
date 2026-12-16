@@ -1,7 +1,113 @@
 {
-  "date": "2026-12-16",
-  "time": "15:15",
-  "sector_flow": [],
+  "date": "2026-12-17",
+  "time": "06:28",
+  "sector_flow": [
+    {
+      "code": "new_mtc",
+      "name": "摩托车",
+      "change_pct": 1.65,
+      "net_inflow_yi": 15.54,
+      "leader": "千里科技"
+    },
+    {
+      "code": "new_jxhy",
+      "name": "机械行业",
+      "change_pct": 1.19,
+      "net_inflow_yi": 676.9,
+      "leader": "*ST动力"
+    },
+    {
+      "code": "new_stock",
+      "name": "次新股",
+      "change_pct": 1.09,
+      "net_inflow_yi": 391.49,
+      "leader": "猎奇智能"
+    },
+    {
+      "code": "new_mthy",
+      "name": "煤炭行业",
+      "change_pct": 0.83,
+      "net_inflow_yi": 161.04,
+      "leader": "晋控煤业"
+    },
+    {
+      "code": "new_dzxx",
+      "name": "电子信息",
+      "change_pct": 0.42,
+      "net_inflow_yi": 1222.14,
+      "leader": "二六三"
+    },
+    {
+      "code": "new_yqyb",
+      "name": "仪器仪表",
+      "change_pct": 0.39,
+      "net_inflow_yi": 157.83,
+      "leader": "智度股份"
+    },
+    {
+      "code": "new_qczz",
+      "name": "汽车制造",
+      "change_pct": 0.34,
+      "net_inflow_yi": 373.21,
+      "leader": "汉马科技"
+    },
+    {
+      "code": "new_dzqj",
+      "name": "电子器件",
+      "change_pct": 0.3,
+      "net_inflow_yi": 876.4,
+      "leader": "华控赛格"
+    },
+    {
+      "code": "new_blhy",
+      "name": "玻璃行业",
+      "change_pct": 0.07,
+      "net_inflow_yi": 41.2,
+      "leader": "菲利华"
+    },
+    {
+      "code": "new_qtxy",
+      "name": "其它行业",
+      "change_pct": 0.05,
+      "net_inflow_yi": 126.58,
+      "leader": "赛摩智能"
+    },
+    {
+      "code": "new_ysjs",
+      "name": "有色金属",
+      "change_pct": -0.01,
+      "net_inflow_yi": 259.43,
+      "leader": "宝武镁业"
+    },
+    {
+      "code": "new_hghy",
+      "name": "化工行业",
+      "change_pct": -0.07,
+      "net_inflow_yi": 253.15,
+      "leader": "航锦科技"
+    },
+    {
+      "code": "new_zzhy",
+      "name": "造纸行业",
+      "change_pct": -0.09,
+      "net_inflow_yi": 39.0,
+      "leader": "青山纸业"
+    },
+    {
+      "code": "new_fjzz",
+      "name": "飞机制造",
+      "change_pct": -0.22,
+      "net_inflow_yi": 36.2,
+      "leader": "洪都航空"
+    },
+    {
+      "code": "new_jrhy",
+      "name": "金融行业",
+      "change_pct": -0.22,
+      "net_inflow_yi": 285.48,
+      "leader": "交通银行"
+    }
+  ],
   "top_gainers": [
     {
       "code": "920023",
@@ -184,5 +290,66 @@
       "open": 6.06
     }
   ],
-  "concept_flow": []
+  "concept_flow": [
+    {
+      "code": "new_mtc",
+      "name": "摩托车",
+      "change_pct": 1.65,
+      "net_inflow_yi": 15.54
+    },
+    {
+      "code": "new_jxhy",
+      "name": "机械行业",
+      "change_pct": 1.19,
+      "net_inflow_yi": 676.9
+    },
+    {
+      "code": "new_stock",
+      "name": "次新股",
+      "change_pct": 1.09,
+      "net_inflow_yi": 391.49
+    },
+    {
+      "code": "new_mthy",
+      "name": "煤炭行业",
+      "change_pct": 0.83,
+      "net_inflow_yi": 161.04
+    },
+    {
+      "code": "new_dzxx",
+      "name": "电子信息",
+      "change_pct": 0.42,
+      "net_inflow_yi": 1222.14
+    },
+    {
+      "code": "new_yqyb",
+      "name": "仪器仪表",
+      "change_pct": 0.39,
+      "net_inflow_yi": 157.83
+    },
+    {
+      "code": "new_qczz",
+      "name": "汽车制造",
+      "change_pct": 0.34,
+      "net_inflow_yi": 373.21
+    },
+    {
+      "code": "new_dzqj",
+      "name": "电子器件",
+      "change_pct": 0.3,
+      "net_inflow_yi": 876.4
+    },
+    {
+      "code": "new_blhy",
+      "name": "玻璃行业",
+      "change_pct": 0.07,
+      "net_inflow_yi": 41.2
+    },
+    {
+      "code": "new_qtxy",
+      "name": "其它行业",
+      "change_pct": 0.05,
+      "net_inflow_yi": 126.58
+    }
+  ]
 }
