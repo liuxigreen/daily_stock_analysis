@@ -1,164 +1,164 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "candidates": [
     {
-      "code": "000697",
-      "name": "炼石航空",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 125.0,
-      "score": 90.0,
-      "pe": -17.54,
-      "pb": 3.8
+      "code": "000678",
+      "name": "襄阳轴承",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值21.4%，涨+0.6%",
+      "market_cap_yi": 86.0,
+      "score": 100.0,
+      "pe": -170.91,
+      "pb": 11.12
     },
     {
-      "code": "600501",
-      "name": "航天晨光",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 55.0,
-      "score": 90.0,
-      "pe": -25.54,
-      "pb": 3.52
+      "code": "002031",
+      "name": "巨轮智能",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值17.3%，涨+1.1%",
+      "market_cap_yi": 124.0,
+      "score": 100.0,
+      "pe": -53.31,
+      "pb": 6.7
     },
     {
-      "code": "002928",
-      "name": "华夏航空",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 84.0,
-      "score": 90.0,
-      "pe": 13.37,
-      "pb": 2.11
+      "code": "301313",
+      "name": "凡拓数创",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值17.2%，涨+1.0%",
+      "market_cap_yi": 71.0,
+      "score": 100.0,
+      "pe": -53.83,
+      "pb": 12.85
     },
     {
-      "code": "000672",
-      "name": "上峰材料",
+      "code": "000572",
+      "name": "海马汽车",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值17.1%，涨+1.4%",
+      "market_cap_yi": 58.0,
+      "score": 100.0,
+      "pe": -39.36,
+      "pb": 3.91
+    },
+    {
+      "code": "600396",
+      "name": "华电辽能",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值15.8%，涨+1.0%",
+      "market_cap_yi": 146.0,
+      "score": 100.0,
+      "pe": 513.47,
+      "pb": 11.16
+    },
+    {
+      "code": "002163",
+      "name": "海南发展",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值15.3%，涨+1.8%",
+      "market_cap_yi": 58.0,
+      "score": 100.0,
+      "pe": -12.27,
+      "pb": 10.84
+    },
+    {
+      "code": "600127",
+      "name": "金健米业",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值12.0%，涨+1.8%",
+      "market_cap_yi": 57.0,
+      "score": 100.0,
+      "pe": 1506.78,
+      "pb": 8.72
+    },
+    {
+      "code": "301391",
+      "name": "卡莱特",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值12.0%，涨+0.6%",
+      "market_cap_yi": 66.0,
+      "score": 100.0,
+      "pe": 330.57,
+      "pb": 3.06
+    },
+    {
+      "code": "300508",
+      "name": "维宏股份",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值11.0%，涨+0.6%",
+      "market_cap_yi": 60.0,
+      "score": 100.0,
+      "pe": 67.64,
+      "pb": 6.79
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值17.6%，涨+0.2%",
+      "market_cap_yi": 230.0,
+      "score": 97.0,
+      "pe": 830.04,
+      "pb": 5.7
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "source": "accumulation",
+      "reason": "蓄势信号：活跃蓄势：成交/市值15.8%，涨+1.0%",
+      "market_cap_yi": 300.0,
+      "score": 97.0,
+      "pe": 939.5,
+      "pb": 5.77
+    },
+    {
+      "code": "002756",
+      "name": "永兴材料",
       "source": "chain",
       "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 121.0,
+      "market_cap_yi": 179.0,
       "score": 90.0,
-      "pe": 18.46,
-      "pb": 1.03
-    },
-    {
-      "code": "301090",
-      "name": "华润材料",
-      "source": "chain",
-      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 84.0,
-      "score": 90.0,
-      "pe": -98.28,
-      "pb": 1.27
-    },
-    {
-      "code": "603196",
-      "name": "璞源材料",
-      "source": "chain",
-      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 62.0,
-      "score": 90.0,
-      "pe": 195.26,
-      "pb": 2.97
+      "pe": 26.53,
+      "pb": 1.29
     },
     {
       "code": "001369",
       "name": "双欣材料",
       "source": "chain",
       "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 108.0,
+      "market_cap_yi": 109.0,
       "score": 90.0,
-      "pe": 15.19,
-      "pb": 1.52
+      "pe": 15.36,
+      "pb": 1.53
     },
     {
-      "code": "600789",
-      "name": "鲁抗医药",
-      "source": "chain",
-      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
-      "market_cap_yi": 68.0,
-      "score": 90.0,
-      "pe": 54.33,
-      "pb": 1.3
-    },
-    {
-      "code": "603885",
-      "name": "吉祥航空",
-      "source": "chain",
-      "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 231.0,
-      "score": 87.0,
-      "pe": 22.17,
-      "pb": 3.04
-    },
-    {
-      "code": "002709",
-      "name": "天赐材料",
+      "code": "301090",
+      "name": "华润材料",
       "source": "chain",
       "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
-      "market_cap_yi": 495.0,
-      "score": 87.0,
-      "pe": 34.2,
-      "pb": 2.35
+      "market_cap_yi": 85.0,
+      "score": 90.0,
+      "pe": -99.31,
+      "pb": 1.28
     },
     {
-      "code": "688192",
-      "name": "迪哲医药",
-      "source": "chain",
-      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
-      "market_cap_yi": 304.0,
-      "score": 87.0,
-      "pe": -38.21,
-      "pb": 6.1
-    },
-    {
-      "code": "600029",
-      "name": "南方航空",
+      "code": "002928",
+      "name": "华夏航空",
       "source": "chain",
       "reason": "产业链传导(军工航天): 待补涨，军费预算增长 → 装备采购放量 → 供应链弹性",
-      "market_cap_yi": 930.0,
-      "score": 75.0,
-      "pe": 102.6,
-      "pb": 3.15
-    },
-    {
-      "code": "600196",
-      "name": "复星医药",
-      "source": "chain",
-      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
-      "market_cap_yi": 563.0,
-      "score": 75.0,
-      "pe": 16.6,
-      "pb": 1.12
-    },
-    {
-      "code": "601607",
-      "name": "上海医药",
-      "source": "chain",
-      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
-      "market_cap_yi": 591.0,
-      "score": 75.0,
-      "pe": 10.35,
-      "pb": 0.74
-    },
-    {
-      "code": "600103",
-      "name": "青山纸业",
-      "source": "screening",
-      "reason": "中盘蓄势：82亿，涨+2.5%，活跃度20.9%",
-      "market_cap_yi": 82.0,
-      "score": 75.0,
-      "pe": 150.61,
-      "pb": 2.05
+      "market_cap_yi": 85.0,
+      "score": 90.0,
+      "pe": 13.51,
+      "pb": 2.13
     }
   ],
   "stats": {
     "total": 15,
     "by_source": {
-      "chain": 14,
-      "screening": 1
+      "accumulation": 11,
+      "chain": 4
     },
-    "avg_market_cap": 260,
+    "avg_market_cap": 114,
     "data_source_status": "ok"
   }
 }
