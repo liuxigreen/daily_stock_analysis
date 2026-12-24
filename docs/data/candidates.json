@@ -1,33 +1,154 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "candidates": [
     {
-      "code": "600127",
-      "name": "金健米业",
-      "source": "screening",
-      "reason": "中盘蓄势：57亿，涨-1.6%，活跃度19.9%",
-      "market_cap_yi": 57.0,
+      "code": "002019",
+      "name": "亿帆医药",
+      "source": "chain",
+      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
+      "market_cap_yi": 100.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "688166",
+      "name": "博瑞医药",
+      "source": "chain",
+      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
+      "market_cap_yi": 111.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "688176",
+      "name": "亚虹医药",
+      "source": "chain",
+      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
+      "market_cap_yi": 53.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "603196",
+      "name": "璞源材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 73.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 141.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "301090",
+      "name": "华润材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 85.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "300398",
+      "name": "飞凯材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 154.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "688503",
+      "name": "聚和材料",
+      "source": "chain",
+      "reason": "产业链传导(半导体国产替代): 待补涨，大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "market_cap_yi": 92.0,
+      "score": 90.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "000963",
+      "name": "华东医药",
+      "source": "chain",
+      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
+      "market_cap_yi": 420.0,
+      "score": 87.0,
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "601607",
+      "name": "上海医药",
+      "source": "chain",
+      "reason": "产业链传导(创新药): 待补涨，医保谈判常态化 → 创新药出海 → CXO订单回暖",
+      "market_cap_yi": 601.0,
       "score": 75.0,
-      "pe": 1501.69,
-      "pb": 8.69
+      "pe": null,
+      "pb": null
+    },
+    {
+      "code": "600103",
+      "name": "青山纸业",
+      "source": "screening",
+      "reason": "中盘蓄势：76亿，涨+2.1%，活跃度9.3%",
+      "market_cap_yi": 76.0,
+      "score": 69.3157894736842,
+      "pe": 138.46,
+      "pb": 1.88
+    },
+    {
+      "code": "600121",
+      "name": "郑州煤电",
+      "source": "screening",
+      "reason": "中盘蓄势：50亿，涨-0.5%，活跃度3.3%",
+      "market_cap_yi": 50.0,
+      "score": 63.32,
+      "pe": -5.36,
+      "pb": 7.4
     },
     {
       "code": "600186",
       "name": "莲花控股",
       "source": "screening",
-      "reason": "中盘蓄势：156亿，涨-0.8%，活跃度4.3%",
-      "market_cap_yi": 156.0,
-      "score": 64.3076923076923,
-      "pe": 48.28,
-      "pb": 7.38
+      "reason": "中盘蓄势：155亿，涨-0.3%，活跃度3.2%",
+      "market_cap_yi": 155.0,
+      "score": 63.21290322580645,
+      "pe": 48.11,
+      "pb": 7.35
+    },
+    {
+      "code": "600105",
+      "name": "永鼎股份",
+      "source": "screening",
+      "reason": "中盘蓄势：291亿，涨+0.0%，活跃度3.1%",
+      "market_cap_yi": 291.0,
+      "score": 61.054982817869416,
+      "pe": 124.72,
+      "pb": 7.52
     }
   ],
   "stats": {
-    "total": 2,
+    "total": 14,
     "by_source": {
-      "screening": 2
+      "chain": 10,
+      "screening": 4
     },
-    "avg_market_cap": 106,
+    "avg_market_cap": 172,
     "data_source_status": "ok"
   }
 }
