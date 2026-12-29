@@ -1,564 +1,667 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "catalysts": [
     {
-      "title": "蓄势信号：逆市吸筹：跌-0.3%但主力59.7亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.0%但主力24.5亿",
       "type": "accumulation",
-      "theme": "农药化肥",
+      "theme": "塑料制品",
       "urgency": "high"
     },
     {
-      "title": "蓄势信号：逆市吸筹：跌-0.6%但主力95.7亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.0%但主力98.0亿",
       "type": "accumulation",
       "theme": "煤炭行业",
       "urgency": "high"
     },
     {
-      "title": "蓄势信号：逆市吸筹：跌-0.8%但主力41.0亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.1%但主力11.0亿",
       "type": "accumulation",
-      "theme": "飞机制造",
+      "theme": "家具行业",
       "urgency": "high"
     },
     {
-      "title": "蓄势信号：逆市吸筹：跌-0.8%但主力289.3亿",
-      "type": "accumulation",
-      "theme": "有色金属",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-0.9%但主力21.2亿",
-      "type": "accumulation",
-      "theme": "船舶制造",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.0%但主力195.5亿",
-      "type": "accumulation",
-      "theme": "生物制药",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.0%但主力19.3亿",
-      "type": "accumulation",
-      "theme": "供水供气",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.0%但主力75.8亿",
-      "type": "accumulation",
-      "theme": "食品行业",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.1%但主力124.9亿",
-      "type": "accumulation",
-      "theme": "交通运输",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.1%但主力16.8亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.1%但主力18.7亿",
       "type": "accumulation",
       "theme": "水泥行业",
       "urgency": "high"
     },
     {
-      "title": "蓄势信号：逆市吸筹：跌-1.2%但主力70.8亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.1%但主力298.2亿",
       "type": "accumulation",
-      "theme": "酒店旅游",
+      "theme": "金融行业",
       "urgency": "high"
     },
     {
-      "title": "蓄势信号：逆市吸筹：跌-1.3%但主力23.9亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.1%但主力667.4亿",
       "type": "accumulation",
-      "theme": "物资外贸",
+      "theme": "电子器件",
       "urgency": "high"
     },
     {
-      "title": "蓄势信号：逆市吸筹：跌-1.4%但主力9.7亿",
-      "type": "accumulation",
-      "theme": "陶瓷行业",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.4%但主力123.5亿",
-      "type": "accumulation",
-      "theme": "商业百货",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.4%但主力103.9亿",
-      "type": "accumulation",
-      "theme": "电力行业",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.5%但主力43.8亿",
-      "type": "accumulation",
-      "theme": "服装鞋类",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.5%但主力122.8亿",
-      "type": "accumulation",
-      "theme": "家电行业",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.6%但主力154.6亿",
-      "type": "accumulation",
-      "theme": "仪器仪表",
-      "urgency": "high"
-    },
-    {
-      "title": "蓄势信号：逆市吸筹：跌-1.7%但主力41.2亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.2%但主力37.6亿",
       "type": "accumulation",
       "theme": "造纸行业",
       "urgency": "high"
     },
     {
-      "title": "蓄势信号：逆市吸筹：跌-1.8%但主力80.0亿",
+      "title": "蓄势信号：逆市吸筹：跌-0.2%但主力232.8亿",
       "type": "accumulation",
-      "theme": "建筑建材",
+      "theme": "化工行业",
       "urgency": "high"
     },
     {
-      "title": "产业链传导：军工航天 — 航天彩虹, 航天南湖已启动",
+      "title": "蓄势信号：逆市吸筹：跌-0.2%但主力13.4亿",
+      "type": "accumulation",
+      "theme": "陶瓷行业",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.4%但主力113.0亿",
+      "type": "accumulation",
+      "theme": "酿酒行业",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.4%但主力71.3亿",
+      "type": "accumulation",
+      "theme": "纺织行业",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.5%但主力64.1亿",
+      "type": "accumulation",
+      "theme": "酒店旅游",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.5%但主力1060.0亿",
+      "type": "accumulation",
+      "theme": "电子信息",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.5%但主力15.7亿",
+      "type": "accumulation",
+      "theme": "摩托车",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.5%但主力140.6亿",
+      "type": "accumulation",
+      "theme": "农林牧渔",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.6%但主力176.1亿",
+      "type": "accumulation",
+      "theme": "生物制药",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.7%但主力296.0亿",
+      "type": "accumulation",
+      "theme": "有色金属",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-0.8%但主力20.6亿",
+      "type": "accumulation",
+      "theme": "综合行业",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-1.0%但主力42.3亿",
+      "type": "accumulation",
+      "theme": "服装鞋类",
+      "urgency": "high"
+    },
+    {
+      "title": "蓄势信号：逆市吸筹：跌-1.0%但主力53.2亿",
+      "type": "accumulation",
+      "theme": "医疗器械",
+      "urgency": "high"
+    },
+    {
+      "title": "产业链传导：新能源车 — 华盛锂电, 铜冠铜箔已启动",
+      "type": "chain_propagation",
+      "theme": "新能源车",
+      "next": [
+        "德赛电池"
+      ],
+      "urgency": "medium"
+    },
+    {
+      "title": "产业链传导：光伏风电 — 海力风电, 金刚光伏已启动",
+      "type": "chain_propagation",
+      "theme": "光伏风电",
+      "next": [
+        "节能风电",
+        "电气风电"
+      ],
+      "urgency": "medium"
+    },
+    {
+      "title": "产业链传导：军工航天 — 航天南湖, 洪都航空已启动",
       "type": "chain_propagation",
       "theme": "军工航天",
       "next": [
-        "航天信息",
-        "国科军工",
-        "吉祥航空"
+        "炼石航空",
+        "广联航空",
+        "航天彩虹"
       ],
       "urgency": "medium"
     },
     {
-      "title": "产业链传导：新能源车 — 野马电池已启动",
+      "title": "产业链传导：半导体国产替代 — 天赐材料已启动",
       "type": "chain_propagation",
-      "theme": "新能源车",
+      "theme": "半导体国产替代",
       "next": [
-        "华盛锂电",
-        "德赛电池",
-        "铜冠铜箔"
+        "国瓷材料",
+        "海亮材料",
+        "飞凯材料"
       ],
       "urgency": "medium"
     },
     {
-      "title": "一周大涨近40% 人形机器人“卖铲子”概念火了",
+      "title": "尾盘直线拉升！V型反弹！芯片股发生了啥？",
       "type": "news",
-      "theme": "人形机器人",
+      "theme": "半导体国产替代",
       "urgency": "medium"
     },
     {
-      "title": "做好光伏锂电池等产能调控 工信部部署2027年重点工作",
-      "type": "news",
-      "theme": "新能源车",
-      "urgency": "medium"
-    },
-    {
-      "title": "平安基金黄维：看好2027年医药、出海、 内需周期等投资方向",
-      "type": "news",
-      "theme": "创新药",
-      "urgency": "medium"
-    },
-    {
-      "title": "美股存储芯片股暗盘集体上涨，芯片巨头即将涨价",
+      "title": "全球市场：美股三大指数收跌 加密货币、存储概念走低  国际金银价格普跌",
       "type": "news",
       "theme": "AI算力",
       "urgency": "medium"
     },
     {
-      "title": "光大保德信基金姚石：左侧布局 看好人形机器人的加速验证期",
-      "type": "news",
-      "theme": "人形机器人",
-      "urgency": "medium"
-    },
-    {
-      "title": "火箭上天，股价落地 商业航天正在校准预期",
+      "title": "地缘冲突升级！美军对古巴发动“精确打击” 军工股获融资加仓(名单)",
       "type": "news",
       "theme": "军工航天",
       "urgency": "medium"
     },
     {
-      "title": "创新药板块单季净利润整体大增344%，市场却不买账：2027年三重兑现倒计时，拐点真的来了？",
+      "title": "没有英伟达？美银预测芯片股明年Q1触底反弹 点名“五大首选股”！",
       "type": "news",
-      "theme": "创新药",
+      "theme": "半导体国产替代",
       "urgency": "medium"
     },
     {
-      "title": "美股算力、港股应用、亚太分红怎么选更有未来？",
+      "title": "刚刚灵巧手再进化 赛道龙头开源新技能！(附股)",
+      "type": "news",
+      "theme": "人形机器人",
+      "urgency": "medium"
+    },
+    {
+      "title": "消费级现货跌价 存储市场呈现结构性分化",
       "type": "news",
       "theme": "AI算力",
+      "urgency": "medium"
+    },
+    {
+      "title": "算力沉海升空：究竟在探索什么？",
+      "type": "news",
+      "theme": "AI算力",
+      "urgency": "medium"
+    },
+    {
+      "title": "Anthropic据报绕过算力中间商 直签52亿美元十年租约 Fluidstack转向自建数据中心",
+      "type": "news",
+      "theme": "AI算力",
+      "urgency": "medium"
+    },
+    {
+      "title": "首批主动ETF满月运行观察：10只跑赢基准 医药生物与机械设备权重上升",
+      "type": "news",
+      "theme": "半导体国产替代",
+      "urgency": "medium"
+    },
+    {
+      "title": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议",
+      "type": "news",
+      "theme": "半导体国产替代",
       "urgency": "medium"
     }
   ],
   "accumulation_signals": [
     {
-      "code": "new_nyhf",
-      "name": "农药化肥",
-      "change_pct": -0.35,
-      "net_inflow_yi": 59.71,
+      "code": "new_slzp",
+      "name": "塑料制品",
+      "change_pct": -0.02,
+      "net_inflow_yi": 24.46,
       "up_count": 0,
       "down_count": 0,
-      "leader": "川能动力",
+      "leader": "浙江众成",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-0.3%但主力59.7亿"
+        "逆市吸筹：跌-0.0%但主力24.5亿"
       ],
       "level": "sector"
     },
     {
       "code": "new_mthy",
       "name": "煤炭行业",
-      "change_pct": -0.59,
-      "net_inflow_yi": 95.65,
+      "change_pct": -0.04,
+      "net_inflow_yi": 98.04,
       "up_count": 0,
       "down_count": 0,
-      "leader": "金瑞矿业",
+      "leader": "冀中能源",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-0.6%但主力95.7亿"
+        "逆市吸筹：跌-0.0%但主力98.0亿"
       ],
       "level": "sector"
     },
     {
-      "code": "new_fjzz",
-      "name": "飞机制造",
-      "change_pct": -0.78,
-      "net_inflow_yi": 41.01,
+      "code": "new_jjhy",
+      "name": "家具行业",
+      "change_pct": -0.05,
+      "net_inflow_yi": 11.0,
       "up_count": 0,
       "down_count": 0,
-      "leader": "中航西飞",
+      "leader": "ST美克",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-0.8%但主力41.0亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_ysjs",
-      "name": "有色金属",
-      "change_pct": -0.85,
-      "net_inflow_yi": 289.3,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "金瑞矿业",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-0.8%但主力289.3亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_cbzz",
-      "name": "船舶制造",
-      "change_pct": -0.95,
-      "net_inflow_yi": 21.19,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "中船防务",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-0.9%但主力21.2亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_swzz",
-      "name": "生物制药",
-      "change_pct": -0.96,
-      "net_inflow_yi": 195.52,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "ST海王",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.0%但主力195.5亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_gsgq",
-      "name": "供水供气",
-      "change_pct": -0.98,
-      "net_inflow_yi": 19.32,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "洪城环境",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.0%但主力19.3亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_sphy",
-      "name": "食品行业",
-      "change_pct": -1.03,
-      "net_inflow_yi": 75.83,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "海欣食品",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.0%但主力75.8亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_jtys",
-      "name": "交通运输",
-      "change_pct": -1.08,
-      "net_inflow_yi": 124.92,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "盐 田 港",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.1%但主力124.9亿"
+        "逆市吸筹：跌-0.1%但主力11.0亿"
       ],
       "level": "sector"
     },
     {
       "code": "new_snhy",
       "name": "水泥行业",
-      "change_pct": -1.1,
-      "net_inflow_yi": 16.8,
+      "change_pct": -0.06,
+      "net_inflow_yi": 18.73,
       "up_count": 0,
       "down_count": 0,
-      "leader": "华新建材",
+      "leader": "金圆股份",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-1.1%但主力16.8亿"
+        "逆市吸筹：跌-0.1%但主力18.7亿"
       ],
       "level": "sector"
     },
     {
-      "code": "new_jdly",
-      "name": "酒店旅游",
-      "change_pct": -1.16,
-      "net_inflow_yi": 70.76,
+      "code": "new_jrhy",
+      "name": "金融行业",
+      "change_pct": -0.08,
+      "net_inflow_yi": 298.19,
       "up_count": 0,
       "down_count": 0,
-      "leader": "峨眉山Ａ",
+      "leader": "北京银行",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-1.2%但主力70.8亿"
+        "逆市吸筹：跌-0.1%但主力298.2亿"
       ],
       "level": "sector"
     },
     {
-      "code": "new_wzwm",
-      "name": "物资外贸",
-      "change_pct": -1.32,
-      "net_inflow_yi": 23.86,
+      "code": "new_dzqj",
+      "name": "电子器件",
+      "change_pct": -0.14,
+      "net_inflow_yi": 667.41,
       "up_count": 0,
       "down_count": 0,
-      "leader": "五矿发展",
+      "leader": "国光电器",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-1.3%但主力23.9亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_tchy",
-      "name": "陶瓷行业",
-      "change_pct": -1.41,
-      "net_inflow_yi": 9.72,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "道氏技术",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.4%但主力9.7亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_sybh",
-      "name": "商业百货",
-      "change_pct": -1.44,
-      "net_inflow_yi": 123.52,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "飞亚达",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.4%但主力123.5亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_dlhy",
-      "name": "电力行业",
-      "change_pct": -1.45,
-      "net_inflow_yi": 103.88,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "梅雁吉祥",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.4%但主力103.9亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_fzxl",
-      "name": "服装鞋类",
-      "change_pct": -1.5,
-      "net_inflow_yi": 43.84,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "富安娜",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.5%但主力43.8亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_jdhy",
-      "name": "家电行业",
-      "change_pct": -1.5,
-      "net_inflow_yi": 122.76,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "TCL智家",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.5%但主力122.8亿"
-      ],
-      "level": "sector"
-    },
-    {
-      "code": "new_yqyb",
-      "name": "仪器仪表",
-      "change_pct": -1.55,
-      "net_inflow_yi": 154.62,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "*ST开元",
-      "score": 40,
-      "reasons": [
-        "逆市吸筹：跌-1.6%但主力154.6亿"
+        "逆市吸筹：跌-0.1%但主力667.4亿"
       ],
       "level": "sector"
     },
     {
       "code": "new_zzhy",
       "name": "造纸行业",
-      "change_pct": -1.72,
-      "net_inflow_yi": 41.23,
+      "change_pct": -0.16,
+      "net_inflow_yi": 37.63,
       "up_count": 0,
       "down_count": 0,
-      "leader": "凯恩股份",
+      "leader": "ST晨鸣",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-1.7%但主力41.2亿"
+        "逆市吸筹：跌-0.2%但主力37.6亿"
       ],
       "level": "sector"
     },
     {
-      "code": "new_jzjc",
-      "name": "建筑建材",
-      "change_pct": -1.79,
-      "net_inflow_yi": 79.97,
+      "code": "new_hghy",
+      "name": "化工行业",
+      "change_pct": -0.18,
+      "net_inflow_yi": 232.77,
       "up_count": 0,
       "down_count": 0,
-      "leader": "广田集团",
+      "leader": "乐凯胶片",
       "score": 40,
       "reasons": [
-        "逆市吸筹：跌-1.8%但主力80.0亿"
+        "逆市吸筹：跌-0.2%但主力232.8亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_tchy",
+      "name": "陶瓷行业",
+      "change_pct": -0.19,
+      "net_inflow_yi": 13.36,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "ST能特",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.2%但主力13.4亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_ljhy",
+      "name": "酿酒行业",
+      "change_pct": -0.39,
+      "net_inflow_yi": 112.99,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "ST通葡",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.4%但主力113.0亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_fzhy",
+      "name": "纺织行业",
+      "change_pct": -0.42,
+      "net_inflow_yi": 71.3,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "ST如意",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.4%但主力71.3亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_jdly",
+      "name": "酒店旅游",
+      "change_pct": -0.49,
+      "net_inflow_yi": 64.1,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "*ST西旅",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.5%但主力64.1亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_dzxx",
+      "name": "电子信息",
+      "change_pct": -0.52,
+      "net_inflow_yi": 1060.02,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "*ST赛为",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.5%但主力1060.0亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_mtc",
+      "name": "摩托车",
+      "change_pct": -0.53,
+      "net_inflow_yi": 15.71,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "钱江摩托",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.5%但主力15.7亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_nlmy",
+      "name": "农林牧渔",
+      "change_pct": -0.54,
+      "net_inflow_yi": 140.64,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "万向德农",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.5%但主力140.6亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_swzz",
+      "name": "生物制药",
+      "change_pct": -0.58,
+      "net_inflow_yi": 176.1,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "石药景峰",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.6%但主力176.1亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_ysjs",
+      "name": "有色金属",
+      "change_pct": -0.72,
+      "net_inflow_yi": 296.03,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "中稀有色",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.7%但主力296.0亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_zhhy",
+      "name": "综合行业",
+      "change_pct": -0.85,
+      "net_inflow_yi": 20.56,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "中广核技",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-0.8%但主力20.6亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_fzxl",
+      "name": "服装鞋类",
+      "change_pct": -0.97,
+      "net_inflow_yi": 42.29,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "ST雪发",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-1.0%但主力42.3亿"
+      ],
+      "level": "sector"
+    },
+    {
+      "code": "new_ylqx",
+      "name": "医疗器械",
+      "change_pct": -1.0,
+      "net_inflow_yi": 53.18,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "维力医疗",
+      "score": 40,
+      "reasons": [
+        "逆市吸筹：跌-1.0%但主力53.2亿"
       ],
       "level": "sector"
     }
   ],
   "chain_propagations": [
     {
-      "theme": "军工航天",
-      "logic": "军费预算增长 → 装备采购放量 → 供应链弹性",
-      "started": [
-        {
-          "code": "002389",
-          "name": "航天彩虹",
-          "change_pct": 3.65
-        },
-        {
-          "code": "688552",
-          "name": "航天南湖",
-          "change_pct": 3.12
-        }
-      ],
-      "next_opportunities": [
-        {
-          "code": "600271",
-          "name": "航天信息",
-          "market_cap_yi": 131.0,
-          "change_pct": 1.87
-        },
-        {
-          "code": "688543",
-          "name": "国科军工",
-          "market_cap_yi": 108.0,
-          "change_pct": 1.13
-        },
-        {
-          "code": "603885",
-          "name": "吉祥航空",
-          "market_cap_yi": 232.0,
-          "change_pct": 0.47
-        },
-        {
-          "code": "600316",
-          "name": "洪都航空",
-          "market_cap_yi": 200.0,
-          "change_pct": 0.25
-        },
-        {
-          "code": "688562",
-          "name": "航天软件",
-          "market_cap_yi": 57.0,
-          "change_pct": 0.07
-        }
-      ],
-      "average_change": 3.38,
-      "not_started_count": 25,
-      "total_market_cap_yi": 5465.0
-    },
-    {
       "theme": "新能源车",
       "logic": "渗透率50%+ → 固态电池突破 → 电池材料升级",
       "started": [
         {
-          "code": "605378",
-          "name": "野马电池",
-          "change_pct": 2.9
-        }
-      ],
-      "next_opportunities": [
-        {
           "code": "688353",
           "name": "华盛锂电",
-          "market_cap_yi": 93.0,
-          "change_pct": 1.26
-        },
-        {
-          "code": "000049",
-          "name": "德赛电池",
-          "market_cap_yi": 75.0,
-          "change_pct": -0.05
+          "change_pct": 2.53
         },
         {
           "code": "301217",
           "name": "铜冠铜箔",
-          "market_cap_yi": 437.0,
-          "change_pct": -4.8
+          "change_pct": 2.05
         }
       ],
-      "average_change": 2.9,
-      "not_started_count": 3,
-      "total_market_cap_yi": 605.0
+      "next_opportunities": [
+        {
+          "code": "000049",
+          "name": "德赛电池",
+          "market_cap_yi": 74.0,
+          "change_pct": -1.03
+        }
+      ],
+      "average_change": 2.29,
+      "not_started_count": 1,
+      "total_market_cap_yi": 74.0
+    },
+    {
+      "theme": "光伏风电",
+      "logic": "产能出清 → 价格企稳 → 十五五新能源规划 → 装机旺季",
+      "started": [
+        {
+          "code": "301155",
+          "name": "海力风电",
+          "change_pct": 3.13
+        },
+        {
+          "code": "300093",
+          "name": "金刚光伏",
+          "change_pct": 3.0
+        }
+      ],
+      "next_opportunities": [
+        {
+          "code": "601016",
+          "name": "节能风电",
+          "market_cap_yi": 177.0,
+          "change_pct": 1.12
+        },
+        {
+          "code": "688660",
+          "name": "电气风电",
+          "market_cap_yi": 82.0,
+          "change_pct": 0.33
+        }
+      ],
+      "average_change": 3.06,
+      "not_started_count": 2,
+      "total_market_cap_yi": 259.0
+    },
+    {
+      "theme": "军工航天",
+      "logic": "军费预算增长 → 装备采购放量 → 供应链弹性",
+      "started": [
+        {
+          "code": "688552",
+          "name": "航天南湖",
+          "change_pct": 2.58
+        },
+        {
+          "code": "600316",
+          "name": "洪都航空",
+          "change_pct": 2.05
+        }
+      ],
+      "next_opportunities": [
+        {
+          "code": "000697",
+          "name": "炼石航空",
+          "market_cap_yi": 118.0,
+          "change_pct": 1.69
+        },
+        {
+          "code": "300900",
+          "name": "广联航空",
+          "market_cap_yi": 54.0,
+          "change_pct": 1.35
+        },
+        {
+          "code": "002389",
+          "name": "航天彩虹",
+          "market_cap_yi": 172.0,
+          "change_pct": 0.69
+        },
+        {
+          "code": "300446",
+          "name": "航天智造",
+          "market_cap_yi": 87.0,
+          "change_pct": 0.49
+        },
+        {
+          "code": "002648",
+          "name": "卫星化学",
+          "market_cap_yi": 872.0,
+          "change_pct": 0.35
+        }
+      ],
+      "average_change": 2.31,
+      "not_started_count": 25,
+      "total_market_cap_yi": 5412.0
+    },
+    {
+      "theme": "半导体国产替代",
+      "logic": "大基金三期 → 设备国产化 → 材料配套 → 封测升级",
+      "started": [
+        {
+          "code": "002709",
+          "name": "天赐材料",
+          "change_pct": 2.02
+        }
+      ],
+      "next_opportunities": [
+        {
+          "code": "300285",
+          "name": "国瓷材料",
+          "market_cap_yi": 346.0,
+          "change_pct": 1.73
+        },
+        {
+          "code": "002203",
+          "name": "海亮材料",
+          "market_cap_yi": 306.0,
+          "change_pct": 1.52
+        },
+        {
+          "code": "300398",
+          "name": "飞凯材料",
+          "market_cap_yi": 149.0,
+          "change_pct": 0.42
+        },
+        {
+          "code": "002149",
+          "name": "西部材料",
+          "market_cap_yi": 136.0,
+          "change_pct": 0.36
+        },
+        {
+          "code": "000672",
+          "name": "上峰材料",
+          "market_cap_yi": 117.0,
+          "change_pct": 0.33
+        }
+      ],
+      "average_change": 2.02,
+      "not_started_count": 12,
+      "total_market_cap_yi": 1757.0
     }
   ],
   "forward_events": [
@@ -595,244 +698,244 @@
   ],
   "sectors": [
     {
-      "code": "new_glql",
-      "name": "公路桥梁",
-      "change_pct": 0.91,
-      "net_inflow_yi": 13.89,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "深高速"
-    },
-    {
-      "code": "new_jrhy",
-      "name": "金融行业",
-      "change_pct": 0.74,
-      "net_inflow_yi": 331.82,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "中国太保"
-    },
-    {
-      "code": "new_ljhy",
-      "name": "酿酒行业",
-      "change_pct": 0.15,
-      "net_inflow_yi": 96.44,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "*ST尼雅"
-    },
-    {
-      "code": "new_nyhf",
-      "name": "农药化肥",
-      "change_pct": -0.35,
-      "net_inflow_yi": 59.71,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "川能动力"
-    },
-    {
-      "code": "new_mthy",
-      "name": "煤炭行业",
-      "change_pct": -0.59,
-      "net_inflow_yi": 95.65,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "金瑞矿业"
-    },
-    {
       "code": "new_fjzz",
       "name": "飞机制造",
-      "change_pct": -0.78,
-      "net_inflow_yi": 41.01,
+      "change_pct": 1.56,
+      "net_inflow_yi": 43.86,
       "up_count": 0,
       "down_count": 0,
-      "leader": "中航西飞"
-    },
-    {
-      "code": "new_ysjs",
-      "name": "有色金属",
-      "change_pct": -0.85,
-      "net_inflow_yi": 289.3,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "金瑞矿业"
+      "leader": "航发科技"
     },
     {
       "code": "new_cbzz",
       "name": "船舶制造",
-      "change_pct": -0.95,
-      "net_inflow_yi": 21.19,
+      "change_pct": 1.53,
+      "net_inflow_yi": 24.85,
       "up_count": 0,
       "down_count": 0,
-      "leader": "中船防务"
+      "leader": "中国船舶"
     },
     {
-      "code": "new_swzz",
-      "name": "生物制药",
-      "change_pct": -0.96,
-      "net_inflow_yi": 195.52,
+      "code": "new_stock",
+      "name": "次新股",
+      "change_pct": 1.37,
+      "net_inflow_yi": 274.75,
       "up_count": 0,
       "down_count": 0,
-      "leader": "ST海王"
-    },
-    {
-      "code": "new_gsgq",
-      "name": "供水供气",
-      "change_pct": -0.98,
-      "net_inflow_yi": 19.32,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "洪城环境"
-    },
-    {
-      "code": "new_sphy",
-      "name": "食品行业",
-      "change_pct": -1.03,
-      "net_inflow_yi": 75.83,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "海欣食品"
-    },
-    {
-      "code": "new_jtys",
-      "name": "交通运输",
-      "change_pct": -1.08,
-      "net_inflow_yi": 124.92,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "盐 田 港"
-    },
-    {
-      "code": "new_snhy",
-      "name": "水泥行业",
-      "change_pct": -1.1,
-      "net_inflow_yi": 16.8,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "华新建材"
-    },
-    {
-      "code": "new_jdly",
-      "name": "酒店旅游",
-      "change_pct": -1.16,
-      "net_inflow_yi": 70.76,
-      "up_count": 0,
-      "down_count": 0,
-      "leader": "峨眉山Ａ"
+      "leader": "长进光子"
     },
     {
       "code": "new_wzwm",
       "name": "物资外贸",
-      "change_pct": -1.32,
-      "net_inflow_yi": 23.86,
+      "change_pct": 1.24,
+      "net_inflow_yi": 19.5,
       "up_count": 0,
       "down_count": 0,
-      "leader": "五矿发展"
+      "leader": "浙江东方"
+    },
+    {
+      "code": "new_gthy",
+      "name": "钢铁行业",
+      "change_pct": 1.17,
+      "net_inflow_yi": 68.64,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "大金重工"
+    },
+    {
+      "code": "new_fzjx",
+      "name": "纺织机械",
+      "change_pct": 0.96,
+      "net_inflow_yi": 7.12,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "上工申贝"
+    },
+    {
+      "code": "new_dlhy",
+      "name": "电力行业",
+      "change_pct": 0.8,
+      "net_inflow_yi": 115.92,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "梅雁吉祥"
+    },
+    {
+      "code": "new_blhy",
+      "name": "玻璃行业",
+      "change_pct": 0.78,
+      "net_inflow_yi": 48.47,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "亚玛顿"
+    },
+    {
+      "code": "new_jtys",
+      "name": "交通运输",
+      "change_pct": 0.68,
+      "net_inflow_yi": 162.78,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "中原内配"
+    },
+    {
+      "code": "new_gsgq",
+      "name": "供水供气",
+      "change_pct": 0.57,
+      "net_inflow_yi": 18.28,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "滨海能源"
+    },
+    {
+      "code": "new_fdsb",
+      "name": "发电设备",
+      "change_pct": 0.46,
+      "net_inflow_yi": 114.18,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "天融信"
+    },
+    {
+      "code": "new_glql",
+      "name": "公路桥梁",
+      "change_pct": 0.44,
+      "net_inflow_yi": 15.35,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "重庆路桥"
+    },
+    {
+      "code": "new_nyhf",
+      "name": "农药化肥",
+      "change_pct": 0.28,
+      "net_inflow_yi": 61.25,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "利民股份"
+    },
+    {
+      "code": "new_syhy",
+      "name": "石油行业",
+      "change_pct": 0.28,
+      "net_inflow_yi": 32.23,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "海默科技"
+    },
+    {
+      "code": "new_jzjc",
+      "name": "建筑建材",
+      "change_pct": 0.23,
+      "net_inflow_yi": 86.45,
+      "up_count": 0,
+      "down_count": 0,
+      "leader": "ST龙元"
     }
   ],
   "fund_flow_top10": [
     {
       "code": "",
-      "name": "深高速",
-      "change_pct": 0.91,
+      "name": "航发科技",
+      "change_pct": 1.56,
       "turnover": 0,
-      "net_inflow_yi": 13.89,
-      "market_cap_yi": 0,
-      "sector": "公路桥梁"
-    },
-    {
-      "code": "",
-      "name": "中国太保",
-      "change_pct": 0.74,
-      "turnover": 0,
-      "net_inflow_yi": 331.82,
-      "market_cap_yi": 0,
-      "sector": "金融行业"
-    },
-    {
-      "code": "",
-      "name": "*ST尼雅",
-      "change_pct": 0.15,
-      "turnover": 0,
-      "net_inflow_yi": 96.44,
-      "market_cap_yi": 0,
-      "sector": "酿酒行业"
-    },
-    {
-      "code": "",
-      "name": "川能动力",
-      "change_pct": -0.35,
-      "turnover": 0,
-      "net_inflow_yi": 59.71,
-      "market_cap_yi": 0,
-      "sector": "农药化肥"
-    },
-    {
-      "code": "",
-      "name": "金瑞矿业",
-      "change_pct": -0.59,
-      "turnover": 0,
-      "net_inflow_yi": 95.65,
-      "market_cap_yi": 0,
-      "sector": "煤炭行业"
-    },
-    {
-      "code": "",
-      "name": "中航西飞",
-      "change_pct": -0.78,
-      "turnover": 0,
-      "net_inflow_yi": 41.01,
+      "net_inflow_yi": 43.86,
       "market_cap_yi": 0,
       "sector": "飞机制造"
     },
     {
       "code": "",
-      "name": "金瑞矿业",
-      "change_pct": -0.85,
+      "name": "中国船舶",
+      "change_pct": 1.53,
       "turnover": 0,
-      "net_inflow_yi": 289.3,
-      "market_cap_yi": 0,
-      "sector": "有色金属"
-    },
-    {
-      "code": "",
-      "name": "中船防务",
-      "change_pct": -0.95,
-      "turnover": 0,
-      "net_inflow_yi": 21.19,
+      "net_inflow_yi": 24.85,
       "market_cap_yi": 0,
       "sector": "船舶制造"
     },
     {
       "code": "",
-      "name": "ST海王",
-      "change_pct": -0.96,
+      "name": "长进光子",
+      "change_pct": 1.37,
       "turnover": 0,
-      "net_inflow_yi": 195.52,
+      "net_inflow_yi": 274.75,
       "market_cap_yi": 0,
-      "sector": "生物制药"
+      "sector": "次新股"
     },
     {
       "code": "",
-      "name": "洪城环境",
-      "change_pct": -0.98,
+      "name": "浙江东方",
+      "change_pct": 1.24,
       "turnover": 0,
-      "net_inflow_yi": 19.32,
+      "net_inflow_yi": 19.5,
+      "market_cap_yi": 0,
+      "sector": "物资外贸"
+    },
+    {
+      "code": "",
+      "name": "大金重工",
+      "change_pct": 1.17,
+      "turnover": 0,
+      "net_inflow_yi": 68.64,
+      "market_cap_yi": 0,
+      "sector": "钢铁行业"
+    },
+    {
+      "code": "",
+      "name": "上工申贝",
+      "change_pct": 0.96,
+      "turnover": 0,
+      "net_inflow_yi": 7.12,
+      "market_cap_yi": 0,
+      "sector": "纺织机械"
+    },
+    {
+      "code": "",
+      "name": "梅雁吉祥",
+      "change_pct": 0.8,
+      "turnover": 0,
+      "net_inflow_yi": 115.92,
+      "market_cap_yi": 0,
+      "sector": "电力行业"
+    },
+    {
+      "code": "",
+      "name": "亚玛顿",
+      "change_pct": 0.78,
+      "turnover": 0,
+      "net_inflow_yi": 48.47,
+      "market_cap_yi": 0,
+      "sector": "玻璃行业"
+    },
+    {
+      "code": "",
+      "name": "中原内配",
+      "change_pct": 0.68,
+      "turnover": 0,
+      "net_inflow_yi": 162.78,
+      "market_cap_yi": 0,
+      "sector": "交通运输"
+    },
+    {
+      "code": "",
+      "name": "滨海能源",
+      "change_pct": 0.57,
+      "turnover": 0,
+      "net_inflow_yi": 18.28,
       "market_cap_yi": 0,
       "sector": "供水供气"
     }
   ],
   "top_headlines": [
-    "行云科技又传来利好！",
-    "腾讯“龙虾”QClaw正式停运",
-    "实探追觅科技生产线复工状况",
-    "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析",
-    "国投策略：年底的悲观会准么？",
-    "12月27日晚间上市公司利好消息一览(附名单)",
-    "国金策略：最乐观的人从不谈春季躁动",
-    "周末要闻汇总：证监会与央行、国资委等交流 谋划出台更多增量政策",
-    "中泰策略：泛红利&#x2B;科技结构性机会",
-    "东吴策略：下蹲蓄力 静待一个更流畅的春季躁动"
+    "ST合力泰股价跌破1元",
+    "比亚迪追加投资地平线",
+    "ST龙大预重整有新进展",
+    "尾盘直线拉升！V型反弹！芯片股发生了啥？",
+    "古巴宣布与美国断交 处于“全面战备状态”",
+    "全球市场：美股三大指数收跌 加密货币、存储概念走低  国际金银价格普跌",
+    "AI内存竞争提速：海力士提前量产HBM4E 三星有望重回第一",
+    "国产GPU龙头摩尔线程拟发四款GPU新品 前三季度营收增逾3倍",
+    "地缘冲突升级！美军对古巴发动“精确打击” 军工股获融资加仓(名单)",
+    "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准"
   ],
   "northbound_flow": {},
   "margin_data": {},
@@ -841,7 +944,7 @@
     "sectors_scanned": 49,
     "stocks_scanned": 5584,
     "accumulation_signals": 20,
-    "chain_propagations": 2,
-    "news_catalysts": 8
+    "chain_propagations": 4,
+    "news_catalysts": 20
   }
 }
