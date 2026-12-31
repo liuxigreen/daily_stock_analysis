@@ -1,355 +1,355 @@
 {
-  "date": "2026-12-31",
-  "time": "07:27",
+  "date": "2027-01-01",
+  "time": "05:10",
   "sector_flow": [
     {
-      "code": "new_tchy",
-      "name": "陶瓷行业",
-      "change_pct": 3.95,
-      "net_inflow_yi": 14.33,
-      "leader": "恒力重工"
+      "code": "new_dzxx",
+      "name": "电子信息",
+      "change_pct": 4.12,
+      "net_inflow_yi": 1490.07,
+      "leader": "网宿科技"
     },
     {
-      "code": "new_cbzz",
-      "name": "船舶制造",
-      "change_pct": 2.19,
-      "net_inflow_yi": 41.11,
-      "leader": "中国船舶"
-    },
-    {
-      "code": "new_ljhy",
-      "name": "酿酒行业",
-      "change_pct": 1.95,
-      "net_inflow_yi": 155.89,
-      "leader": "兰州黄河"
-    },
-    {
-      "code": "new_gsgq",
-      "name": "供水供气",
-      "change_pct": 1.23,
-      "net_inflow_yi": 20.06,
-      "leader": "*ST国中"
-    },
-    {
-      "code": "new_mthy",
-      "name": "煤炭行业",
-      "change_pct": 1.19,
-      "net_inflow_yi": 108.55,
-      "leader": "晋控煤业"
-    },
-    {
-      "code": "new_jrhy",
-      "name": "金融行业",
-      "change_pct": 0.89,
-      "net_inflow_yi": 413.49,
-      "leader": "浦发银行"
-    },
-    {
-      "code": "new_nyhf",
-      "name": "农药化肥",
-      "change_pct": 0.88,
-      "net_inflow_yi": 68.27,
-      "leader": "利民股份"
+      "code": "new_qczz",
+      "name": "汽车制造",
+      "change_pct": 2.87,
+      "net_inflow_yi": 314.98,
+      "leader": "宁波华翔"
     },
     {
       "code": "new_ysjs",
       "name": "有色金属",
-      "change_pct": 0.82,
-      "net_inflow_yi": 355.57,
-      "leader": "章源钨业"
+      "change_pct": 2.83,
+      "net_inflow_yi": 531.89,
+      "leader": "西部矿业"
     },
     {
-      "code": "new_wzwm",
-      "name": "物资外贸",
-      "change_pct": 0.68,
-      "net_inflow_yi": 32.97,
-      "leader": "中成股份"
+      "code": "new_yqyb",
+      "name": "仪器仪表",
+      "change_pct": 2.81,
+      "net_inflow_yi": 134.7,
+      "leader": "东华测试"
     },
     {
-      "code": "new_jtys",
-      "name": "交通运输",
-      "change_pct": 0.6,
-      "net_inflow_yi": 180.08,
-      "leader": "中远海能"
+      "code": "new_fjzz",
+      "name": "飞机制造",
+      "change_pct": 2.79,
+      "net_inflow_yi": 48.88,
+      "leader": "航天动力"
     },
     {
-      "code": "new_dlhy",
-      "name": "电力行业",
-      "change_pct": 0.49,
-      "net_inflow_yi": 123.98,
-      "leader": "桂冠电力"
+      "code": "new_dqhy",
+      "name": "电器行业",
+      "change_pct": 2.46,
+      "net_inflow_yi": 125.06,
+      "leader": "宁波东力"
     },
     {
-      "code": "new_glql",
-      "name": "公路桥梁",
-      "change_pct": 0.49,
-      "net_inflow_yi": 14.31,
-      "leader": "现代投资"
+      "code": "new_ysbz",
+      "name": "印刷包装",
+      "change_pct": 2.22,
+      "net_inflow_yi": 30.17,
+      "leader": "昇兴股份"
     },
     {
-      "code": "new_jzjc",
-      "name": "建筑建材",
-      "change_pct": 0.35,
-      "net_inflow_yi": 137.1,
-      "leader": "中铁装配"
+      "code": "new_fdsb",
+      "name": "发电设备",
+      "change_pct": 2.18,
+      "net_inflow_yi": 146.4,
+      "leader": "天融信"
     },
     {
-      "code": "new_hqhy",
-      "name": "化纤行业",
-      "change_pct": 0.22,
-      "net_inflow_yi": 44.15,
-      "leader": "华峰化学"
+      "code": "new_cmyl",
+      "name": "传媒娱乐",
+      "change_pct": 2.17,
+      "net_inflow_yi": 66.44,
+      "leader": "奥飞娱乐"
     },
     {
-      "code": "new_swzz",
-      "name": "生物制药",
-      "change_pct": 0.08,
-      "net_inflow_yi": 187.07,
-      "leader": "古汉医药"
+      "code": "new_ylqx",
+      "name": "医疗器械",
+      "change_pct": 2.15,
+      "net_inflow_yi": 52.82,
+      "leader": "迪安诊断"
+    },
+    {
+      "code": "new_sybh",
+      "name": "商业百货",
+      "change_pct": 2.07,
+      "net_inflow_yi": 122.73,
+      "leader": "藏格矿业"
+    },
+    {
+      "code": "new_dzqj",
+      "name": "电子器件",
+      "change_pct": 2.04,
+      "net_inflow_yi": 737.29,
+      "leader": "长盈精密"
+    },
+    {
+      "code": "new_mtc",
+      "name": "摩托车",
+      "change_pct": 2.0,
+      "net_inflow_yi": 14.73,
+      "leader": "电科芯片"
+    },
+    {
+      "code": "new_qtxy",
+      "name": "其它行业",
+      "change_pct": 2.0,
+      "net_inflow_yi": 158.17,
+      "leader": "高伟达"
+    },
+    {
+      "code": "new_kfq",
+      "name": "开发区",
+      "change_pct": 1.92,
+      "net_inflow_yi": 21.7,
+      "leader": "张江高科"
     }
   ],
   "top_gainers": [
     {
-      "code": "300027",
-      "name": "ST华谊",
-      "change_pct": 20.23,
-      "turnover": 6.62,
-      "high": 1.07,
-      "low": 0.96,
-      "open": 0.98
+      "code": "301698",
+      "name": "N宇隆",
+      "change_pct": 330.57,
+      "turnover": 83.02,
+      "high": 36.3,
+      "low": 24.5,
+      "open": 28.0
     },
     {
-      "code": "300779",
-      "name": "惠城环保",
+      "code": "920316",
+      "name": "N鑫巨宏",
+      "change_pct": 148.82,
+      "turnover": 95.29,
+      "high": 209.98,
+      "low": 180.22,
+      "open": 203.0
+    },
+    {
+      "code": "920207",
+      "name": "众诚科技",
+      "change_pct": 29.97,
+      "turnover": 27.51,
+      "high": 27.58,
+      "low": 21.49,
+      "open": 21.5
+    },
+    {
+      "code": "301231",
+      "name": "荣信文化",
+      "change_pct": 20.02,
+      "turnover": 16.04,
+      "high": 31.3,
+      "low": 26.95,
+      "open": 26.95
+    },
+    {
+      "code": "300768",
+      "name": "迪普科技",
       "change_pct": 20.01,
-      "turnover": 4.53,
-      "high": 32.39,
-      "low": 31.67,
-      "open": 32.38
+      "turnover": 16.05,
+      "high": 25.13,
+      "low": 21.05,
+      "open": 21.72
     },
     {
-      "code": "688066",
-      "name": "*ST航图",
+      "code": "688607",
+      "name": "康众科技",
+      "change_pct": 20.01,
+      "turnover": 6.39,
+      "high": 42.23,
+      "low": 35.09,
+      "open": 35.35
+    },
+    {
+      "code": "688561",
+      "name": "奇安信",
       "change_pct": 20.0,
-      "turnover": 13.88,
-      "high": 0.96,
-      "low": 0.76,
-      "open": 0.76
+      "turnover": 10.13,
+      "high": 47.45,
+      "low": 39.19,
+      "open": 39.98
     },
     {
-      "code": "301292",
-      "name": "海科新源",
+      "code": "688031",
+      "name": "星环科技",
+      "change_pct": 20.0,
+      "turnover": 13.08,
+      "high": 66.72,
+      "low": 57.2,
+      "open": 57.84
+    },
+    {
+      "code": "688132",
+      "name": "邦彦技术",
+      "change_pct": 20.0,
+      "turnover": 1.9,
+      "high": 12.96,
+      "low": 11.09,
+      "open": 11.09
+    },
+    {
+      "code": "688435",
+      "name": "英方软件",
+      "change_pct": 20.0,
+      "turnover": 13.09,
+      "high": 45.6,
+      "low": 45.5,
+      "open": 45.6
+    },
+    {
+      "code": "688651",
+      "name": "盛邦安全",
+      "change_pct": 20.0,
+      "turnover": 37.11,
+      "high": 43.08,
+      "low": 37.09,
+      "open": 37.45
+    },
+    {
+      "code": "301557",
+      "name": "常友科技",
+      "change_pct": 20.0,
+      "turnover": 10.13,
+      "high": 64.63,
+      "low": 53.01,
+      "open": 54.0
+    },
+    {
+      "code": "688229",
+      "name": "博睿数据",
       "change_pct": 19.99,
-      "turnover": 31.61,
-      "high": 45.32,
-      "low": 37.03,
-      "open": 37.38
+      "turnover": 16.42,
+      "high": 79.88,
+      "low": 68.58,
+      "open": 70.0
     },
     {
-      "code": "300374",
-      "name": "中铁装配",
-      "change_pct": 19.95,
-      "turnover": 10.78,
-      "high": 9.08,
-      "low": 7.76,
-      "open": 7.76
+      "code": "688080",
+      "name": "映翰通",
+      "change_pct": 19.99,
+      "turnover": 4.83,
+      "high": 33.73,
+      "low": 27.96,
+      "open": 27.96
     },
     {
-      "code": "301053",
-      "name": "远信工业",
-      "change_pct": 19.51,
-      "turnover": 17.6,
-      "high": 28.54,
-      "low": 23.75,
-      "open": 23.75
+      "code": "688158",
+      "name": "优刻得",
+      "change_pct": 19.99,
+      "turnover": 11.08,
+      "high": 29.59,
+      "low": 24.71,
+      "open": 24.71
     },
     {
-      "code": "300557",
-      "name": "理工光科",
-      "change_pct": 13.19,
-      "turnover": 7.03,
-      "high": 20.5,
-      "low": 17.58,
-      "open": 17.67
+      "code": "300017",
+      "name": "网宿科技",
+      "change_pct": 19.99,
+      "turnover": 10.83,
+      "high": 23.41,
+      "low": 19.76,
+      "open": 20.23
     },
     {
-      "code": "300340",
-      "name": "科恒股份",
-      "change_pct": 12.79,
-      "turnover": 23.89,
-      "high": 10.21,
-      "low": 8.43,
-      "open": 8.64
+      "code": "688262",
+      "name": "国芯科技",
+      "change_pct": 19.99,
+      "turnover": 10.94,
+      "high": 37.88,
+      "low": 32.46,
+      "open": 32.46
     },
     {
-      "code": "300606",
-      "name": "金太阳",
-      "change_pct": 12.16,
-      "turnover": 12.57,
-      "high": 30.82,
-      "low": 27.4,
-      "open": 27.56
+      "code": "688030",
+      "name": "山石网科",
+      "change_pct": 19.98,
+      "turnover": 16.58,
+      "high": 28.34,
+      "low": 23.2,
+      "open": 23.99
     },
     {
-      "code": "688353",
-      "name": "华盛锂电",
-      "change_pct": 11.94,
-      "turnover": 6.72,
-      "high": 66.6,
-      "low": 55.6,
-      "open": 58.0
+      "code": "300302",
+      "name": "同有科技",
+      "change_pct": 19.98,
+      "turnover": 15.76,
+      "high": 24.02,
+      "low": 20.66,
+      "open": 20.8
     },
     {
-      "code": "920122",
-      "name": "中纺标",
-      "change_pct": 10.74,
-      "turnover": 12.23,
-      "high": 23.23,
-      "low": 18.81,
-      "open": 19.15
-    },
-    {
-      "code": "300674",
-      "name": "宇信科技",
-      "change_pct": 10.65,
-      "turnover": 25.57,
-      "high": 24.69,
-      "low": 20.03,
-      "open": 20.28
-    },
-    {
-      "code": "600491",
-      "name": "ST龙元",
-      "change_pct": 10.48,
-      "turnover": 7.82,
-      "high": 1.16,
-      "low": 1.07,
-      "open": 1.1
-    },
-    {
-      "code": "600187",
-      "name": "*ST国中",
-      "change_pct": 10.45,
-      "turnover": 6.13,
-      "high": 0.74,
-      "low": 0.6,
-      "open": 0.6
-    },
-    {
-      "code": "002482",
-      "name": "广田集团",
-      "change_pct": 10.44,
-      "turnover": 5.21,
-      "high": 1.27,
-      "low": 1.24,
-      "open": 1.27
-    },
-    {
-      "code": "002547",
-      "name": "*ST春兴",
-      "change_pct": 10.29,
-      "turnover": 1.3,
-      "high": 1.5,
-      "low": 1.5,
-      "open": 1.5
-    },
-    {
-      "code": "600881",
-      "name": "亚泰集团",
-      "change_pct": 10.17,
-      "turnover": 0.76,
-      "high": 1.3,
-      "low": 1.28,
-      "open": 1.28
-    },
-    {
-      "code": "000839",
-      "name": "国安股份",
-      "change_pct": 10.17,
-      "turnover": 5.89,
-      "high": 2.6,
-      "low": 2.35,
-      "open": 2.37
-    },
-    {
-      "code": "000402",
-      "name": "金 融 街",
-      "change_pct": 10.12,
-      "turnover": 4.87,
-      "high": 1.85,
-      "low": 1.85,
-      "open": 1.85
-    },
-    {
-      "code": "601068",
-      "name": "中铝国际",
-      "change_pct": 10.08,
-      "turnover": 0.46,
-      "high": 3.93,
-      "low": 3.56,
-      "open": 3.57
+      "code": "688201",
+      "name": "ST信安",
+      "change_pct": 19.32,
+      "turnover": 8.45,
+      "high": 12.35,
+      "low": 10.73,
+      "open": 10.77
     }
   ],
   "concept_flow": [
     {
-      "code": "new_tchy",
-      "name": "陶瓷行业",
-      "change_pct": 3.95,
-      "net_inflow_yi": 14.33
+      "code": "new_dzxx",
+      "name": "电子信息",
+      "change_pct": 4.12,
+      "net_inflow_yi": 1490.07
     },
     {
-      "code": "new_cbzz",
-      "name": "船舶制造",
-      "change_pct": 2.19,
-      "net_inflow_yi": 41.11
-    },
-    {
-      "code": "new_ljhy",
-      "name": "酿酒行业",
-      "change_pct": 1.95,
-      "net_inflow_yi": 155.89
-    },
-    {
-      "code": "new_gsgq",
-      "name": "供水供气",
-      "change_pct": 1.23,
-      "net_inflow_yi": 20.06
-    },
-    {
-      "code": "new_mthy",
-      "name": "煤炭行业",
-      "change_pct": 1.19,
-      "net_inflow_yi": 108.55
-    },
-    {
-      "code": "new_jrhy",
-      "name": "金融行业",
-      "change_pct": 0.89,
-      "net_inflow_yi": 413.49
-    },
-    {
-      "code": "new_nyhf",
-      "name": "农药化肥",
-      "change_pct": 0.88,
-      "net_inflow_yi": 68.27
+      "code": "new_qczz",
+      "name": "汽车制造",
+      "change_pct": 2.87,
+      "net_inflow_yi": 314.98
     },
     {
       "code": "new_ysjs",
       "name": "有色金属",
-      "change_pct": 0.82,
-      "net_inflow_yi": 355.57
+      "change_pct": 2.83,
+      "net_inflow_yi": 531.89
     },
     {
-      "code": "new_wzwm",
-      "name": "物资外贸",
-      "change_pct": 0.68,
-      "net_inflow_yi": 32.97
+      "code": "new_yqyb",
+      "name": "仪器仪表",
+      "change_pct": 2.81,
+      "net_inflow_yi": 134.7
     },
     {
-      "code": "new_jtys",
-      "name": "交通运输",
-      "change_pct": 0.6,
-      "net_inflow_yi": 180.08
+      "code": "new_fjzz",
+      "name": "飞机制造",
+      "change_pct": 2.79,
+      "net_inflow_yi": 48.88
+    },
+    {
+      "code": "new_dqhy",
+      "name": "电器行业",
+      "change_pct": 2.46,
+      "net_inflow_yi": 125.06
+    },
+    {
+      "code": "new_ysbz",
+      "name": "印刷包装",
+      "change_pct": 2.22,
+      "net_inflow_yi": 30.17
+    },
+    {
+      "code": "new_fdsb",
+      "name": "发电设备",
+      "change_pct": 2.18,
+      "net_inflow_yi": 146.4
+    },
+    {
+      "code": "new_cmyl",
+      "name": "传媒娱乐",
+      "change_pct": 2.17,
+      "net_inflow_yi": 66.44
+    },
+    {
+      "code": "new_ylqx",
+      "name": "医疗器械",
+      "change_pct": 2.15,
+      "net_inflow_yi": 52.82
     }
   ]
 }
